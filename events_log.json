@@ -1,0 +1,1042 @@
+[
+  {
+    "match_id": 2,
+    "minute": 74,
+    "home_team": "Real Madrid",
+    "away_team": "Arsenal",
+    "event_type": "red_card",
+    "player": "Player_30"
+  },
+  {
+    "match_id": 2,
+    "minute": 89,
+    "home_team": "Man City",
+    "away_team": "Liverpool",
+    "event_type": "yellow_card",
+    "player": "Player_7"
+  },
+  {
+    "match_id": 5,
+    "minute": 76,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 1,
+    "minute": 27,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "red_card",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 5,
+    "minute": 12,
+    "home_team": "Man City",
+    "away_team": "Barcelona",
+    "event_type": "goal",
+    "player": "Player_19"
+  },
+  {
+    "match_id": 2,
+    "minute": 76,
+    "home_team": "Arsenal",
+    "away_team": "Arsenal",
+    "event_type": "substitution",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 5,
+    "minute": 73,
+    "home_team": "Man United",
+    "away_team": "Real Madrid",
+    "event_type": "goal",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 2,
+    "minute": 7,
+    "home_team": "Chelsea",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_15"
+  },
+  {
+    "match_id": 1,
+    "minute": 67,
+    "home_team": "Man United",
+    "away_team": "Arsenal",
+    "event_type": "goal",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 2,
+    "minute": 3,
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "event_type": "foul",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 3,
+    "minute": 22,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "event_type": "corner",
+    "player": "Player_9"
+  },
+  {
+    "match_id": 3,
+    "minute": 58,
+    "home_team": "Man United",
+    "away_team": "Barcelona",
+    "event_type": "substitution",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 3,
+    "minute": 11,
+    "home_team": "Barcelona",
+    "away_team": "Real Madrid",
+    "event_type": "foul",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 2,
+    "minute": 78,
+    "home_team": "Chelsea",
+    "away_team": "Barcelona",
+    "event_type": "corner",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 4,
+    "minute": 68,
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "event_type": "red_card",
+    "player": "Player_9"
+  },
+  {
+    "match_id": 2,
+    "minute": 71,
+    "home_team": "Man City",
+    "away_team": "Chelsea",
+    "event_type": "goal",
+    "player": "Player_16"
+  },
+  {
+    "match_id": 4,
+    "minute": 57,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "foul",
+    "player": "Player_29"
+  },
+  {
+    "match_id": 1,
+    "minute": 54,
+    "home_team": "Man City",
+    "away_team": "Man City",
+    "event_type": "foul",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 5,
+    "minute": 90,
+    "home_team": "Chelsea",
+    "away_team": "Chelsea",
+    "event_type": "red_card",
+    "player": "Player_21"
+  },
+  {
+    "match_id": 5,
+    "minute": 46,
+    "home_team": "Man City",
+    "away_team": "Barcelona",
+    "event_type": "substitution",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 2,
+    "minute": 80,
+    "home_team": "Man United",
+    "away_team": "Real Madrid",
+    "event_type": "goal",
+    "player": "Player_11"
+  },
+  {
+    "match_id": 3,
+    "minute": 12,
+    "home_team": "Liverpool",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 2,
+    "minute": 76,
+    "home_team": "Man City",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_16"
+  },
+  {
+    "match_id": 1,
+    "minute": 18,
+    "home_team": "Barcelona",
+    "away_team": "Arsenal",
+    "event_type": "red_card",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 5,
+    "minute": 27,
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "event_type": "foul",
+    "player": "Player_11"
+  },
+  {
+    "match_id": 1,
+    "minute": 48,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "event_type": "red_card",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 1,
+    "minute": 45,
+    "home_team": "Real Madrid",
+    "away_team": "Arsenal",
+    "event_type": "red_card",
+    "player": "Player_5"
+  },
+  {
+    "match_id": 5,
+    "minute": 75,
+    "home_team": "Chelsea",
+    "away_team": "Real Madrid",
+    "event_type": "substitution",
+    "player": "Player_13"
+  },
+  {
+    "match_id": 1,
+    "minute": 38,
+    "home_team": "Barcelona",
+    "away_team": "Arsenal",
+    "event_type": "corner",
+    "player": "Player_30"
+  },
+  {
+    "match_id": 2,
+    "minute": 15,
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "event_type": "goal",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 5,
+    "minute": 7,
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "event_type": "goal",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 4,
+    "minute": 80,
+    "home_team": "Liverpool",
+    "away_team": "Liverpool",
+    "event_type": "substitution",
+    "player": "Player_15"
+  },
+  {
+    "match_id": 2,
+    "minute": 27,
+    "home_team": "Man City",
+    "away_team": "Liverpool",
+    "event_type": "foul",
+    "player": "Player_29"
+  },
+  {
+    "match_id": 4,
+    "minute": 42,
+    "home_team": "Barcelona",
+    "away_team": "Man United",
+    "event_type": "red_card",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 3,
+    "minute": 76,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 3,
+    "minute": 38,
+    "home_team": "Man City",
+    "away_team": "Barcelona",
+    "event_type": "substitution",
+    "player": "Player_4"
+  },
+  {
+    "match_id": 4,
+    "minute": 47,
+    "home_team": "Man City",
+    "away_team": "Liverpool",
+    "event_type": "foul",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 2,
+    "minute": 44,
+    "home_team": "Man City",
+    "away_team": "Barcelona",
+    "event_type": "foul",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 2,
+    "minute": 43,
+    "home_team": "Man United",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_1"
+  },
+  {
+    "match_id": 3,
+    "minute": 18,
+    "home_team": "Real Madrid",
+    "away_team": "Man City",
+    "event_type": "yellow_card",
+    "player": "Player_1"
+  },
+  {
+    "match_id": 1,
+    "minute": 61,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "goal",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 3,
+    "minute": 81,
+    "home_team": "Man United",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_5"
+  },
+  {
+    "match_id": 5,
+    "minute": 57,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "yellow_card",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 4,
+    "minute": 51,
+    "home_team": "Real Madrid",
+    "away_team": "Chelsea",
+    "event_type": "goal",
+    "player": "Player_11"
+  },
+  {
+    "match_id": 4,
+    "minute": 40,
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "event_type": "substitution",
+    "player": "Player_1"
+  },
+  {
+    "match_id": 2,
+    "minute": 50,
+    "home_team": "Chelsea",
+    "away_team": "Barcelona",
+    "event_type": "substitution",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 1,
+    "minute": 20,
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_22"
+  },
+  {
+    "match_id": 5,
+    "minute": 27,
+    "home_team": "Barcelona",
+    "away_team": "Barcelona",
+    "event_type": "red_card",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 1,
+    "minute": 34,
+    "home_team": "Liverpool",
+    "away_team": "Chelsea",
+    "event_type": "red_card",
+    "player": "Player_20"
+  },
+  {
+    "match_id": 4,
+    "minute": 52,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "foul",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 4,
+    "minute": 40,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "yellow_card",
+    "player": "Player_17"
+  },
+  {
+    "match_id": 2,
+    "minute": 58,
+    "home_team": "Liverpool",
+    "away_team": "Real Madrid",
+    "event_type": "substitution",
+    "player": "Player_26"
+  },
+  {
+    "match_id": 3,
+    "minute": 67,
+    "home_team": "Liverpool",
+    "away_team": "Barcelona",
+    "event_type": "foul",
+    "player": "Player_12"
+  },
+  {
+    "match_id": 3,
+    "minute": 28,
+    "home_team": "Liverpool",
+    "away_team": "Real Madrid",
+    "event_type": "yellow_card",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 3,
+    "minute": 10,
+    "home_team": "Chelsea",
+    "away_team": "Chelsea",
+    "event_type": "corner",
+    "player": "Player_19"
+  },
+  {
+    "match_id": 5,
+    "minute": 85,
+    "home_team": "Arsenal",
+    "away_team": "Barcelona",
+    "event_type": "red_card",
+    "player": "Player_7"
+  },
+  {
+    "match_id": 2,
+    "minute": 18,
+    "home_team": "Barcelona",
+    "away_team": "Barcelona",
+    "event_type": "corner",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 1,
+    "minute": 24,
+    "home_team": "Man United",
+    "away_team": "Man City",
+    "event_type": "corner",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 1,
+    "minute": 36,
+    "home_team": "Arsenal",
+    "away_team": "Arsenal",
+    "event_type": "foul",
+    "player": "Player_30"
+  },
+  {
+    "match_id": 5,
+    "minute": 78,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "foul",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 2,
+    "minute": 68,
+    "home_team": "Real Madrid",
+    "away_team": "Man City",
+    "event_type": "foul",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 2,
+    "minute": 56,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "goal",
+    "player": "Player_3"
+  },
+  {
+    "match_id": 4,
+    "minute": 31,
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_2"
+  },
+  {
+    "match_id": 1,
+    "minute": 19,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "corner",
+    "player": "Player_2"
+  },
+  {
+    "match_id": 2,
+    "minute": 88,
+    "home_team": "Arsenal",
+    "away_team": "Arsenal",
+    "event_type": "corner",
+    "player": "Player_27"
+  },
+  {
+    "match_id": 3,
+    "minute": 46,
+    "home_team": "Real Madrid",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_13"
+  },
+  {
+    "match_id": 4,
+    "minute": 72,
+    "home_team": "Chelsea",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 4,
+    "minute": 27,
+    "home_team": "Man City",
+    "away_team": "Chelsea",
+    "event_type": "substitution",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 1,
+    "minute": 68,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "foul",
+    "player": "Player_11"
+  },
+  {
+    "match_id": 3,
+    "minute": 83,
+    "home_team": "Man City",
+    "away_team": "Chelsea",
+    "event_type": "yellow_card",
+    "player": "Player_21"
+  },
+  {
+    "match_id": 3,
+    "minute": 18,
+    "home_team": "Arsenal",
+    "away_team": "Man United",
+    "event_type": "substitution",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 3,
+    "minute": 42,
+    "home_team": "Chelsea",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 1,
+    "minute": 35,
+    "home_team": "Man United",
+    "away_team": "Man United",
+    "event_type": "goal",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 4,
+    "minute": 42,
+    "home_team": "Arsenal",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_7"
+  },
+  {
+    "match_id": 5,
+    "minute": 70,
+    "home_team": "Liverpool",
+    "away_team": "Barcelona",
+    "event_type": "red_card",
+    "player": "Player_26"
+  },
+  {
+    "match_id": 2,
+    "minute": 6,
+    "home_team": "Man City",
+    "away_team": "Arsenal",
+    "event_type": "yellow_card",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 2,
+    "minute": 16,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "red_card",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 4,
+    "minute": 34,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "goal",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 4,
+    "minute": 46,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "goal",
+    "player": "Player_18"
+  },
+  {
+    "match_id": 4,
+    "minute": 37,
+    "home_team": "Barcelona",
+    "away_team": "Chelsea",
+    "event_type": "yellow_card",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 5,
+    "minute": 24,
+    "home_team": "Man United",
+    "away_team": "Man United",
+    "event_type": "corner",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 4,
+    "minute": 27,
+    "home_team": "Man United",
+    "away_team": "Liverpool",
+    "event_type": "yellow_card",
+    "player": "Player_29"
+  },
+  {
+    "match_id": 5,
+    "minute": 67,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "yellow_card",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 2,
+    "minute": 51,
+    "home_team": "Man City",
+    "away_team": "Man City",
+    "event_type": "corner",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 3,
+    "minute": 74,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "substitution",
+    "player": "Player_16"
+  },
+  {
+    "match_id": 3,
+    "minute": 1,
+    "home_team": "Liverpool",
+    "away_team": "Real Madrid",
+    "event_type": "corner",
+    "player": "Player_24"
+  },
+  {
+    "match_id": 2,
+    "minute": 53,
+    "home_team": "Chelsea",
+    "away_team": "Chelsea",
+    "event_type": "red_card",
+    "player": "Player_12"
+  },
+  {
+    "match_id": 5,
+    "minute": 74,
+    "home_team": "Real Madrid",
+    "away_team": "Real Madrid",
+    "event_type": "foul",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 4,
+    "minute": 90,
+    "home_team": "Man United",
+    "away_team": "Real Madrid",
+    "event_type": "yellow_card",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 1,
+    "minute": 5,
+    "home_team": "Liverpool",
+    "away_team": "Real Madrid",
+    "event_type": "corner",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 4,
+    "minute": 15,
+    "home_team": "Arsenal",
+    "away_team": "Arsenal",
+    "event_type": "yellow_card",
+    "player": "Player_2"
+  },
+  {
+    "match_id": 5,
+    "minute": 12,
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "event_type": "substitution",
+    "player": "Player_20"
+  },
+  {
+    "match_id": 3,
+    "minute": 57,
+    "home_team": "Man City",
+    "away_team": "Man United",
+    "event_type": "goal",
+    "player": "Player_28"
+  },
+  {
+    "match_id": 1,
+    "minute": 1,
+    "home_team": "Man United",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 5,
+    "minute": 78,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_8"
+  },
+  {
+    "match_id": 5,
+    "minute": 46,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "event_type": "goal",
+    "player": "Player_26"
+  },
+  {
+    "match_id": 5,
+    "minute": 58,
+    "home_team": "Barcelona",
+    "away_team": "Chelsea",
+    "event_type": "corner",
+    "player": "Player_11"
+  },
+  {
+    "match_id": 1,
+    "minute": 66,
+    "home_team": "Man United",
+    "away_team": "Liverpool",
+    "event_type": "substitution",
+    "player": "Player_15"
+  },
+  {
+    "match_id": 5,
+    "minute": 87,
+    "home_team": "Man City",
+    "away_team": "Man United",
+    "event_type": "substitution",
+    "player": "Player_24"
+  },
+  {
+    "match_id": 2,
+    "minute": 82,
+    "home_team": "Arsenal",
+    "away_team": "Arsenal",
+    "event_type": "corner",
+    "player": "Player_21"
+  },
+  {
+    "match_id": 1,
+    "minute": 23,
+    "home_team": "Liverpool",
+    "away_team": "Man City",
+    "event_type": "goal",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 5,
+    "minute": 24,
+    "home_team": "Man United",
+    "away_team": "Barcelona",
+    "event_type": "yellow_card",
+    "player": "Player_20"
+  },
+  {
+    "match_id": 2,
+    "minute": 88,
+    "home_team": "Real Madrid",
+    "away_team": "Arsenal",
+    "event_type": "goal",
+    "player": "Player_18"
+  },
+  {
+    "match_id": 1,
+    "minute": 8,
+    "home_team": "Barcelona",
+    "away_team": "Arsenal",
+    "event_type": "substitution",
+    "player": "Player_15"
+  },
+  {
+    "match_id": 1,
+    "minute": 47,
+    "home_team": "Man United",
+    "away_team": "Man United",
+    "event_type": "substitution",
+    "player": "Player_9"
+  },
+  {
+    "match_id": 1,
+    "minute": 20,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "event_type": "goal",
+    "player": "Player_17"
+  },
+  {
+    "match_id": 2,
+    "minute": 40,
+    "home_team": "Liverpool",
+    "away_team": "Man United",
+    "event_type": "red_card",
+    "player": "Player_19"
+  },
+  {
+    "match_id": 2,
+    "minute": 16,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "red_card",
+    "player": "Player_16"
+  },
+  {
+    "match_id": 1,
+    "minute": 57,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "goal",
+    "player": "Player_2"
+  },
+  {
+    "match_id": 5,
+    "minute": 18,
+    "home_team": "Barcelona",
+    "away_team": "Barcelona",
+    "event_type": "substitution",
+    "player": "Player_12"
+  },
+  {
+    "match_id": 5,
+    "minute": 65,
+    "home_team": "Chelsea",
+    "away_team": "Liverpool",
+    "event_type": "goal",
+    "player": "Player_27"
+  },
+  {
+    "match_id": 3,
+    "minute": 66,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "yellow_card",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 3,
+    "minute": 52,
+    "home_team": "Real Madrid",
+    "away_team": "Liverpool",
+    "event_type": "red_card",
+    "player": "Player_7"
+  },
+  {
+    "match_id": 4,
+    "minute": 20,
+    "home_team": "Liverpool",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_3"
+  },
+  {
+    "match_id": 3,
+    "minute": 32,
+    "home_team": "Chelsea",
+    "away_team": "Man United",
+    "event_type": "red_card",
+    "player": "Player_23"
+  },
+  {
+    "match_id": 1,
+    "minute": 12,
+    "home_team": "Chelsea",
+    "away_team": "Barcelona",
+    "event_type": "foul",
+    "player": "Player_17"
+  },
+  {
+    "match_id": 2,
+    "minute": 66,
+    "home_team": "Liverpool",
+    "away_team": "Barcelona",
+    "event_type": "foul",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 1,
+    "minute": 78,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_14"
+  },
+  {
+    "match_id": 5,
+    "minute": 48,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "event_type": "foul",
+    "player": "Player_12"
+  },
+  {
+    "match_id": 5,
+    "minute": 88,
+    "home_team": "Real Madrid",
+    "away_team": "Chelsea",
+    "event_type": "substitution",
+    "player": "Player_6"
+  },
+  {
+    "match_id": 2,
+    "minute": 55,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "event_type": "corner",
+    "player": "Player_10"
+  },
+  {
+    "match_id": 3,
+    "minute": 70,
+    "home_team": "Man United",
+    "away_team": "Barcelona",
+    "event_type": "corner",
+    "player": "Player_17"
+  },
+  {
+    "match_id": 4,
+    "minute": 39,
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "event_type": "red_card",
+    "player": "Player_13"
+  },
+  {
+    "match_id": 1,
+    "minute": 5,
+    "home_team": "Chelsea",
+    "away_team": "Man United",
+    "event_type": "yellow_card",
+    "player": "Player_26"
+  },
+  {
+    "match_id": 5,
+    "minute": 25,
+    "home_team": "Arsenal",
+    "away_team": "Man City",
+    "event_type": "red_card",
+    "player": "Player_25"
+  },
+  {
+    "match_id": 3,
+    "minute": 69,
+    "home_team": "Liverpool",
+    "away_team": "Chelsea",
+    "event_type": "substitution",
+    "player": "Player_19"
+  },
+  {
+    "match_id": 5,
+    "minute": 20,
+    "home_team": "Man United",
+    "away_team": "Man City",
+    "event_type": "substitution",
+    "player": "Player_30"
+  },
+  {
+    "match_id": 2,
+    "minute": 79,
+    "home_team": "Chelsea",
+    "away_team": "Chelsea",
+    "event_type": "corner",
+    "player": "Player_7"
+  },
+  {
+    "match_id": 4,
+    "minute": 18,
+    "home_team": "Chelsea",
+    "away_team": "Man City",
+    "event_type": "corner",
+    "player": "Player_9"
+  },
+  {
+    "match_id": 5,
+    "minute": 2,
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "event_type": "substitution",
+    "player": "Player_4"
+  }
+]
